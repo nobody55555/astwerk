@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Astwerk",
+      "hasCanvas": true,
+      "bodyTextLen": 355,
+      "bodyTextHash": "d6825ddc6e0186c7c22ac65b4eb88b24dbee9d54387a5366515ea68e4ae4fb15",
+      "bodyTextPrefix": "Die Krone öffnet sich GENERATIVER FRAKTALBAUM Astwerk Winkel, Ti",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Astwerk",
+      "hasCanvas": true,
+      "bodyTextLen": 355,
+      "bodyTextHash": "d6825ddc6e0186c7c22ac65b4eb88b24dbee9d54387a5366515ea68e4ae4fb15",
+      "bodyTextPrefix": "Die Krone öffnet sich GENERATIVER FRAKTALBAUM Astwerk Winkel, Ti",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
