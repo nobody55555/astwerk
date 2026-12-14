@@ -1,5 +1,25 @@
+# Dependencies and local caches
 node_modules/
-.project_id
-.github_repo
+.vite/
+.nitro/
+.tanstack/
+*.tsbuildinfo
+.eslintcache
+
+# Build output and local Vercel project state
+/.vercel/output/
+/.vercel/cache/
+/.vercel/project.json
+/.output/
+/dist/
+coverage/
+
+# Local environment and workspace identifiers
 .env
 .env.*
+!.env.example
+.project_id
+.github_repo
+
+# Runtime logs
+*.log
